@@ -14,6 +14,8 @@ from backend.routes import router
 from backend.scheduler import shutdown_scheduler, start_scheduler
 from data.seed import main as seed_main
 
+import utils.transport
+import utils.session
 logger = logging.getLogger("uvicorn.error")
 
 
